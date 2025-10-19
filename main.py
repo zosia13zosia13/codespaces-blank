@@ -1,11 +1,8 @@
-def get_book_text(filepath):
-    with open(filepath, "r") as f:
-        text = f.read()
-        print(text)
+from stats import get_count_of_words
 
 def main():
     filepath = "books/frankenstein.txt"
-    get_book_text(filepath)
+    get_count_of_words(filepath)
 
 if __name__ == "__main__":
     main()
